@@ -1,0 +1,9 @@
+{
+	"Args": [
+		"run",
+		"--dir=C:\\Users\\ahmetcan.caglar\\Downloads\\AgodaTest\\testiniumwebproject"
+	],
+	"FailedItems": [
+		"specs\\ExampleScenario.spec:10"
+	]
+}
